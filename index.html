@@ -4,41 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Multiply | Math Practice</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <main class="app-container">
 
         <h1>Multiply</h1>
+
         <p class="subtitle">Build your math confidence.</p>
 
+        <!-- Multiplication problem -->
         <section class="problem">
             <span id="numberA">?</span>
             <span class="operator">×</span>
             <span id="numberB">?</span>
         </section>
 
+        <!-- Answer input -->
         <section class="answer-section">
+
             <label for="answer">Your answer</label>
+
             <input
                 type="number"
                 id="answer"
                 placeholder="Enter answer"
             >
+
         </section>
 
+        <!-- Check answer -->
         <button id="checkButton">Check Answer</button>
 
+        <!-- Feedback -->
         <p id="feedback"></p>
 
-        <section class="score">
-            <span>Correct: <strong id="score">0</strong></span>
-            <span>Questions: <strong id="questionCount">0</strong></span>
-        </section>
-
+        <!-- Next problem -->
         <button id="nextButton">Next Problem</button>
 
     </main>
