@@ -1,0 +1,24 @@
+
+{
+  "name": "Multiply",
+  "short_name": "Multiply",
+  "description": "Build your math confidence with multiplication practice.",
+  "start_url": "/Multiply/",
+  "scope": "/Multiply/",
+  "display": "standalone",
+  "background_color": "#101c36",
+  "theme_color": "#101c36",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/Multiply/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Multiply/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
