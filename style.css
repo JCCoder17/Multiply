@@ -1,0 +1,124 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #14243B;
+    color: #252a34;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main application container */
+.app-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 25px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Heading */
+h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: #777e89;
+    font-size: 15px;
+}
+
+/* Multiplication problem */
+.problem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 40px 0;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.operator {
+    color: #7b8492;
+}
+
+/* Answer input */
+.answer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.answer-section label {
+    font-size: 14px;
+    color: #777e89;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce0e5;
+    border-radius: 8px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #315efb;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+#nextButton {
+    background-color: #e9edf5;
+    color: #252a34;
+}
+
+/* Feedback */
+#feedback {
+    min-height: 24px;
+    margin: 18px 0;
+    font-weight: 600;
+}
+
+/* Score */
+.score {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f3;
+    color: #777e89;
+    font-size: 14px;
+}
+
+.score strong {
+    color: #252a34;
+}
