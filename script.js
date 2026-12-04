@@ -1,4 +1,5 @@
 
+
 // Store the two numbers in the current multiplication problem
 let numberA;
 let numberB;
@@ -25,6 +26,9 @@ function generateProblem() {
 // Generate the first problem when the app loads
 generateProblem();
 
+
+// Check the user's answer
+function checkAnswer() {
 
     // Make sure the answer field is not empty
     if (document.getElementById("answer").value === "") {
@@ -72,3 +76,5 @@ document.getElementById("nextButton").addEventListener("click", function() {
 
     // Clear the previous feedback message
     document.getElementById("feedback").textContent = "";
+
+});
