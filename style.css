@@ -107,18 +107,3 @@ button:active {
     margin: 18px 0;
     font-weight: 600;
 }
-
-/* Score */
-.score {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 25px;
-    padding-top: 20px;
-    border-top: 1px solid #edf0f3;
-    color: #777e89;
-    font-size: 14px;
-}
-
-.score strong {
-    color: #252a34;
-}
