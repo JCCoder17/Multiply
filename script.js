@@ -26,9 +26,6 @@ function generateProblem() {
 generateProblem();
 
 
-// Check the user's answer
-function checkAnswer() {
-
     // Make sure the answer field is not empty
     if (document.getElementById("answer").value === "") {
 
