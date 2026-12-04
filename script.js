@@ -51,4 +51,17 @@ function checkAnswer() {
 // Listen for clicks on the Check Answer button
 document.getElementById("checkButton").addEventListener("click", checkAnswer);
 
-document.getElementById("nextButton").addEventListener("click", generateProblem);
+
+// Listen for clicks on the Next Problem button
+document.getElementById("nextButton").addEventListener("click", function() {
+
+    // Generate a new multiplication problem
+    generateProblem();
+
+    // Clear the previous answer
+    document.getElementById("answer").value = "";
+
+    // Clear the previous feedback message
+    document.getElementById("feedback").textContent = "";
+
+});
