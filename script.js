@@ -78,3 +78,22 @@ document.getElementById("nextButton").addEventListener("click", function() {
     document.getElementById("feedback").textContent = "";
 
 });
+
+
+// Register the service worker for offline support
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener("load", function() {
+
+        navigator.serviceWorker.register("/Multiply/service-worker.js")
+            .then(function() {
+                console.log("Service Worker registered successfully.");
+            })
+            .catch(function(error) {
+                console.log("Service Worker registration failed:", error);
+            });
+
+    });
+
+}
+
