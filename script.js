@@ -7,6 +7,8 @@ let numberB;
 let score = 0;
 let questionCount = 0;
 
+
+// Generate a new multiplication problem
 function generateProblem() {
 
     // Generate two random integers between 1 and 12
@@ -19,15 +21,22 @@ function generateProblem() {
 
 }
 
+
+// Generate the first problem when the app loads
 generateProblem();
 
 
 // Check the user's answer
 function checkAnswer() {
-  if (document.getElementById("answer").value === "") {
-    document.getElementById("feedback").textContent = "Please enter an answer.";
-    return;
-}
+
+    // Make sure the answer field is not empty
+    if (document.getElementById("answer").value === "") {
+
+        document.getElementById("feedback").textContent =
+            "Please enter an answer.";
+
+        return;
+    }
 
     // Get the value entered by the user
     let userAnswer = Number(document.getElementById("answer").value);
@@ -38,15 +47,18 @@ function checkAnswer() {
     // Compare the answers
     if (userAnswer === correctAnswer) {
 
-        document.getElementById("feedback").textContent = "Correct! Well done.";
+        document.getElementById("feedback").textContent =
+            "Correct! Well done.";
 
     } else {
 
-        document.getElementById("feedback").textContent = "Not quite. Try again!";
+        document.getElementById("feedback").textContent =
+            "Not quite. Try again!";
 
     }
 
 }
+
 
 // Listen for clicks on the Check Answer button
 document.getElementById("checkButton").addEventListener("click", checkAnswer);
@@ -63,4 +75,6 @@ document.getElementById("nextButton").addEventListener("click", function() {
 
     // Clear the previous feedback message
     document.getElementById("feedback").textContent = "";
+
+});
 
