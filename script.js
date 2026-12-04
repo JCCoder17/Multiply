@@ -76,5 +76,4 @@ document.getElementById("nextButton").addEventListener("click", function() {
     // Clear the previous feedback message
     document.getElementById("feedback").textContent = "";
 
-});
 
